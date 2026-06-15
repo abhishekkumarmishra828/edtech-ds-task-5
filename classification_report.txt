@@ -1,0 +1,8 @@
+Classification Report
+==========================================================
+class          precision      recall    f1-score   support
+benign              1.00        1.00        1.00         3
+malignant           1.00        1.00        1.00         7
+
+Accuracy: 1.00
+Macro avg   precision=1.00, recall=1.00, f1-score=1.00

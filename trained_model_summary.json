@@ -1,0 +1,72 @@
+{
+  "library": "numpy gradient-descent fallback",
+  "intercept": -0.01397660614233131,
+  "coefficients": {
+    "radius_mean": 1.6719662025614281,
+    "texture_mean": 1.4764425805604797,
+    "perimeter_mean": 1.674605715878812,
+    "area_mean": 1.561764786420457,
+    "smoothness_mean": 1.4241749899847977,
+    "compactness_mean": 1.7222157295740725,
+    "concavity_mean": 1.7907381427475195
+  },
+  "scaler_mean": {
+    "radius_mean": 14.775,
+    "texture_mean": 18.877499999999998,
+    "perimeter_mean": 97.10499999999999,
+    "area_mean": 711.425,
+    "smoothness_mean": 0.095475,
+    "compactness_mean": 0.110025,
+    "concavity_mean": 0.11274999999999999
+  },
+  "scaler_scale": {
+    "radius_mean": 3.3310471326596387,
+    "texture_mean": 3.354585481098969,
+    "perimeter_mean": 23.721308458851926,
+    "area_mean": 323.1738609092635,
+    "smoothness_mean": 0.01229428220759553,
+    "compactness_mean": 0.05966552082233088,
+    "concavity_mean": 0.10088279090112445
+  },
+  "learning_rate": 0.08,
+  "epochs": 8000,
+  "features": [
+    "radius_mean",
+    "texture_mean",
+    "perimeter_mean",
+    "area_mean",
+    "smoothness_mean",
+    "compactness_mean",
+    "concavity_mean"
+  ],
+  "target": "diagnosis_binary",
+  "train_rows": 40,
+  "test_rows": 10,
+  "accuracy": 1.0,
+  "classification_report": {
+    "benign": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 3
+    },
+    "malignant": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 7
+    },
+    "accuracy": 1.0,
+    "macro_avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    }
+  },
+  "confusion_matrix": {
+    "true_benign_pred_benign": 3,
+    "true_benign_pred_malignant": 0,
+    "true_malignant_pred_benign": 0,
+    "true_malignant_pred_malignant": 7
+  }
+}
